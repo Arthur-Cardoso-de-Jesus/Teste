@@ -58,3 +58,8 @@ educasync/
 └── public/
     └── images/              # Ativos estáticos e mídias de interface (Backgrounds, Favicons)
 ````
+
+---
+## Autor
+
+- [@Arthur-Cardoso-de-jesus](https://github.com/Arthur-Cardoso-de-Jesus)
